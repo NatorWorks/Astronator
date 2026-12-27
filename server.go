@@ -30,7 +30,7 @@ import (
 )
 
 const appName = "Astronator"
-const appVersion = "1.0"
+const appVersion = "1.0.1"
 
 //go:embed LICENSE LIZENZEN.txt
 var lizenzFS embed.FS

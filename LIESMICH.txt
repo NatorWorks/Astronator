@@ -10,9 +10,9 @@ INSTALLIEREN
                         Administratorrechte sind nicht nötig. Die Datei ist nicht signiert. Zeigt
                         SmartScreen eine Warnung, geht es über "Weitere Informationen" und
                         "Trotzdem ausführen" weiter. Entfernen: Einstellungen, Apps.
-  Debian, Ubuntu, Mint: sudo apt install ./astronator_1.0-1_amd64.deb
+  Debian, Ubuntu, Mint: sudo apt install ./astronator_1.0.1-1_amd64.deb
                         Entfernen: sudo apt remove astronator
-  Fedora:               sudo dnf install ./astronator-1.0-1.x86_64.rpm
+  Fedora:               sudo dnf install ./astronator-1.0.1-1.x86_64.rpm
                         Entfernen: sudo dnf remove astronator
   Danach steht das Programm im Startmenü und läuft in seinem eigenen Fenster, ohne Browser.
   Unter Linux braucht das Fenster WebKitGTK; das wird bei der Installation automatisch mitgeholt.

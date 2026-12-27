@@ -1,6 +1,10 @@
 ÄNDERUNGEN
 ==========
 
+Astronator 1.0.1 (27.12.2026)
+  - Das Fenster startet jetzt maximiert.
+  - Bei der Installation entsteht eine Verknüpfung auf dem Schreibtisch.
+
 Astronator 1.0 (27.12.2026)
   Erste öffentliche Version.
   - Eigenständiges Programm für Linux und Windows, auf Deutsch und Englisch.

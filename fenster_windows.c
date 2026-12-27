@@ -251,7 +251,6 @@ int fenster_zeigen(const wchar_t *url, const wchar_t *daten) {
   dpi = GetDeviceCaps(dc, LOGPIXELSY);
   ReleaseDC(NULL, dc);
   int w = MulDiv(1400, dpi, 96), hh = MulDiv(900, dpi, 96);
-  BOOL gross = w > aw || hh > ah;
   if (w > aw) w = aw;
   if (hh > ah) hh = ah;
   hw = CreateWindowExW(0, L"Astronator", L"Astronator", WS_OVERLAPPEDWINDOW | WS_CLIPCHILDREN, a.left + (aw - w) / 2, a.top + (ah - hh) / 2, w, hh, NULL, NULL, hi, NULL);
@@ -262,7 +261,7 @@ int fenster_zeigen(const wchar_t *url, const wchar_t *daten) {
     BOOL an = TRUE;
     if (f) f(hw, 20, &an, sizeof an);
   }
-  ShowWindow(hw, gross ? SW_SHOWMAXIMIZED : SW_SHOWNORMAL);
+  ShowWindow(hw, SW_SHOWMAXIMIZED);
   if (FAILED(mk(TRUE, 0, daten, NULL, &oEnv))) {
     fehler = 2;
     DestroyWindow(hw);

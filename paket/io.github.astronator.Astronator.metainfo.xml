@@ -9,5 +9,5 @@
  <description><p>Kalibriert, registriert, stapelt und bearbeitet Deep-Sky-, Kometen- und Mosaikaufnahmen. Liest RAW, FITS, TIFF, PNG und JPEG. Eingebaute KI zum Entrauschen, Schärfen und Trennen von Sternen, ohne Internet.</p></description>
  <launchable type="desktop-id">astronator.desktop</launchable>
  <content_rating type="oars-1.1"/>
- <releases><release version="1.0" date="2026-12-27"/></releases>
+ <releases><release version="1.0.1" date="2026-12-27"/><release version="1.0" date="2026-12-27"/></releases>
 </component>

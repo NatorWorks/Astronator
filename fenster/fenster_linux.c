@@ -185,7 +185,7 @@ int main(int argc, char **argv) {
   int sw = gdk_screen_width ? gdk_screen_width() : 1920, sh = gdk_screen_height ? gdk_screen_height() : 1080;
   gtk_window_set_default_size(win, sw < 1440 ? sw * 95 / 100 : 1400, sh < 960 ? sh * 88 / 100 : 900);
   gtk_widget_set_size_request(view, 860, 520);
-  if (sw < 1440 && gtk_window_maximize) gtk_window_maximize(win);
+  if (gtk_window_maximize) gtk_window_maximize(win);
   gtk_container_add(win, view);
   g_signal_connect_data(win, "delete-event", (P)on_close, 0, 0, 0);
   g_signal_connect_data(view, "drag-data-received", (P)on_ablage, 0, 0, 0);

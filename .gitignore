@@ -9,3 +9,4 @@ ki-training/*.pt
 ki-training/*.so
 *.fit
 *.fits
+paket/symbol.sh

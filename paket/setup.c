@@ -23,7 +23,7 @@
 #define EXE L"Astronator.exe"
 #define UNI L"Deinstallieren.exe"
 #define UKEY L"Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Astronator"
-#define VERS L"1.0"
+#define VERS L"1.0.1"
 #define N 1024
 
 static BOOL silent;
@@ -211,7 +211,7 @@ int WINAPI WinMain(HINSTANCE hi, HINSTANCE hp, LPSTR cl, int show) {
   const wchar_t *c = GetCommandLineW(), *dd = wcsstr(c, L"/D=");
   if (wcsstr(c, L" /S")) silent = TRUE;
   if (dd && wcslen(dd + 3) < 240) wcscpy(dir, dd + 3);
-  if (silent) return install(NULL, dir, FALSE) ? 0 : 1;
+  if (silent) return install(NULL, dir, TRUE) ? 0 : 1;
   INITCOMMONCONTROLSEX ic = {sizeof ic, ICC_STANDARD_CLASSES};
   InitCommonControlsEx(&ic);
   HDC dc = GetDC(NULL);
