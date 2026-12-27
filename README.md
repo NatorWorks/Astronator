@@ -4,9 +4,7 @@
 
 Astroaufnahmen kalibrieren, registrieren, stapeln und bearbeiten, mit eingebauter KI. Für Linux und Windows, ohne Lizenzschlüssel, ohne Anmeldung, ohne Internet.
 
-![Orionnebel M 42, automatisch entwickelt](bilder/m42.jpg)
-
-*Orionnebel M 42: 8 Aufnahmen mit je 20 Sekunden (Seestar S50), mit einem Klick entwickelt.*
+![Bearbeiten mit KI](bilder/bearbeiten-de.png)
 
 ## Was es kann
 
@@ -18,8 +16,6 @@ Astroaufnahmen kalibrieren, registrieren, stapeln und bearbeiten, mit eingebaute
 - **Bearbeiten:** Lichtverschmutzung mit KI oder Messpunkten entfernen, dunkle Sternkerne reparieren, Sternfarben kalibrieren, Schmalbandkanäle kombinieren und vieles mehr
 - **Übergeben:** fertige Bilder direkt in RAW-Konverter und andere Programme öffnen, auch in mehrere zugleich
 - **Bedienen:** Deutsch und Englisch, Dateien und Ordner per Drag & Drop
-
-![Bearbeiten mit KI](bilder/bearbeiten-de.png)
 
 ## Bilder aus dem Programm
 
@@ -62,6 +58,10 @@ Eine Kurzanleitung steht in [LIESMICH.txt](LIESMICH.txt), alle Neuerungen in [AE
 ![Vergleich](bilder/ki-vergleich-de.jpg)
 
 *Orionnebel M 42: links der Stapel, in der Mitte ohne Sterne, rechts entrauscht.*
+
+![Orionnebel M 42, automatisch entwickelt](bilder/m42.jpg)
+
+*Orionnebel M 42: 8 Aufnahmen mit je 20 Sekunden (Seestar S50), mit einem Klick entwickelt.*
 
 Die vier Netze wurden eigens für Astronator trainiert, mit simulierten Himmelsaufnahmen und dem Rauschen eigener Bilder. Fremde Fotos wurden nicht verwendet. Wie das Training abläuft, steht in [ki-training](ki-training/README.md).
 

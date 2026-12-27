@@ -4,9 +4,7 @@
 
 Calibrate, register, stack and edit astrophotography images, with built-in AI. For Linux and Windows. No license key, no account, no internet connection needed.
 
-![Orion Nebula M 42, developed automatically](bilder/m42.jpg)
-
-*Orion Nebula M 42: 8 exposures of 20 seconds each (Seestar S50), developed with one click.*
+![Editing with AI](bilder/bearbeiten-en.png)
 
 ## Features
 
@@ -18,8 +16,6 @@ Calibrate, register, stack and edit astrophotography images, with built-in AI. F
 - **Edit:** remove light pollution with AI or sample points, repair dark star cores, calibrate star colors, combine narrowband channels and much more
 - **Hand over:** open finished images directly in RAW converters and other programs, several at once if you like
 - **Use:** English and German, drag and drop for files and folders
-
-![Editing with AI](bilder/bearbeiten-en.png)
 
 ## Screenshots
 
@@ -62,6 +58,10 @@ Quick start: load your lights with "Lights", click "Stack everything", then "Dev
 ![Comparison](bilder/ki-vergleich-en.jpg)
 
 *Orion Nebula M 42: the stack on the left, without stars in the middle, denoised on the right.*
+
+![Orion Nebula M 42, developed automatically](bilder/m42.jpg)
+
+*Orion Nebula M 42: 8 exposures of 20 seconds each (Seestar S50), developed with one click.*
 
 The four neural networks were trained specifically for Astronator, using simulated sky images and noise taken from the author's own exposures. No third-party photos were used. See [ki-training](ki-training/README.md) (in German) for the training scripts.
 
