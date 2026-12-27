@@ -1,0 +1,40 @@
+name: astronator
+arch: amd64
+platform: linux
+version: "1.0"
+version_schema: none
+release: 1
+section: graphics
+priority: optional
+maintainer: Sascha Pape <noreply@localhost>
+vendor: Sascha Pape
+license: GPL-3.0-only AND LGPL-2.1-only AND BSD-3-Clause AND MIT AND (Apache-2.0 WITH LLVM-exception)
+description: |-
+  Astroaufnahmen stapeln und bearbeiten
+  Kalibriert, registriert, stapelt und bearbeitet Deep-Sky-, Kometen- und
+  Mosaikaufnahmen. Liest RAW, FITS, TIFF, PNG und JPEG. Ohne Lizenzschluessel.
+contents:
+  - {src: ../dist/Astronator, dst: /usr/bin/astronator, file_info: {mode: 0755}}
+  - {src: ../dist/astronator-fenster, dst: /usr/lib/astronator/astronator-fenster, file_info: {mode: 0755}}
+  - {src: ../dist/astronator-gpu, dst: /usr/lib/astronator/astronator-gpu, file_info: {mode: 0755}}
+  - {src: astronator.desktop, dst: /usr/share/applications/astronator.desktop, file_info: {mode: 0644}}
+  - {src: astronator.xml, dst: /usr/share/mime/packages/astronator.xml, file_info: {mode: 0644}}
+  - {src: io.github.astronator.Astronator.metainfo.xml, dst: /usr/share/metainfo/io.github.astronator.Astronator.metainfo.xml, file_info: {mode: 0644}}
+  - {src: icon.svg, dst: /usr/share/icons/hicolor/scalable/apps/astronator.svg, file_info: {mode: 0644}}
+  - {src: icon48.png, dst: /usr/share/icons/hicolor/48x48/apps/astronator.png, file_info: {mode: 0644}}
+  - {src: icon128.png, dst: /usr/share/icons/hicolor/128x128/apps/astronator.png, file_info: {mode: 0644}}
+  - {src: icon256.png, dst: /usr/share/icons/hicolor/256x256/apps/astronator.png, file_info: {mode: 0644}}
+  - {src: ../LIZENZEN.txt, dst: /usr/share/doc/astronator/copyright, file_info: {mode: 0644}}
+  - {src: ../LIESMICH.txt, dst: /usr/share/doc/astronator/LIESMICH.txt, file_info: {mode: 0644}}
+  - {src: ../AENDERUNGEN.txt, dst: /usr/share/doc/astronator/AENDERUNGEN.txt, file_info: {mode: 0644}}
+  - {src: ../LICENSE, dst: /usr/share/doc/astronator/LICENSE, file_info: {mode: 0644}}
+recommends: [xdg-utils]
+overrides:
+  deb:
+    depends: ["libwebkit2gtk-4.1-0 | libwebkit2gtk-4.0-37", "libgtk-3-0 | libgtk-3-0t64"]
+    recommends: [xdg-utils, libvulkan1, mesa-vulkan-drivers]
+  rpm:
+    depends: [webkit2gtk4.1, gtk3]
+    recommends: [xdg-utils, vulkan-loader, mesa-vulkan-drivers]
+rpm: {group: Applications/Multimedia, summary: Astroaufnahmen stapeln und bearbeiten, compression: gzip}
+deb: {compression: xz}

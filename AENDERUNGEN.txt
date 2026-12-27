@@ -1,0 +1,14 @@
+ÄNDERUNGEN
+==========
+
+Astronator 1.0 (27.12.2026)
+  Erste öffentliche Version.
+  - Eigenständiges Programm für Linux und Windows, auf Deutsch und Englisch.
+  - Laden von RAW, FITS, TIFF, PNG und JPEG, auch per Drag & Drop.
+  - Kalibrieren mit Darks, Flats, Bias und Dark-Flats, auch über mehrere Nächte.
+  - Registrieren nach Sternen oder Komet, mit Verzeichnungskorrektur und Mosaik.
+  - Stapeln mit Livestack, Wolkenerkennung, Ausreißerfilter, Drizzle, HDR und Strichspuren.
+  - Eigene Astro-KI: Hintergrund, Entrauschen, Schärfen, Sterne trennen, automatische Entwicklung.
+    Sie rechnet ohne Internet auf dem eigenen Computer, auf Wunsch auf der Grafikkarte.
+  - Bearbeiten mit Rückgängig für jeden Schritt, Schmalbandkanäle kombinieren.
+  - Fertige Bilder direkt an andere Programme übergeben.

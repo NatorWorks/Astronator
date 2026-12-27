@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<mime-info xmlns="http://www.freedesktop.org/standards/shared-mime-info">
+ <mime-type type="application/x-astronator-projekt"><comment>Astronator-Projekt</comment><glob pattern="*.astronator"/><glob pattern="*.fapp"/><icon name="astronator"/></mime-type>
+</mime-info>

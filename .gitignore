@@ -1,0 +1,11 @@
+raw/lib/
+raw/obj/
+dist/
+*.syso
+__pycache__/
+ki-training/*.npy
+ki-training/*.npz
+ki-training/*.pt
+ki-training/*.so
+*.fit
+*.fits

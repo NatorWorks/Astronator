@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+ <id>io.github.astronator.Astronator</id>
+ <metadata_license>CC0-1.0</metadata_license>
+ <project_license>GPL-3.0-only</project_license>
+ <name>Astronator</name>
+ <summary>Astroaufnahmen stapeln und bearbeiten</summary>
+ <developer id="io.github.astronator"><name>Sascha Pape</name></developer>
+ <description><p>Kalibriert, registriert, stapelt und bearbeitet Deep-Sky-, Kometen- und Mosaikaufnahmen. Liest RAW, FITS, TIFF, PNG und JPEG. Eingebaute KI zum Entrauschen, Schärfen und Trennen von Sternen, ohne Internet.</p></description>
+ <launchable type="desktop-id">astronator.desktop</launchable>
+ <content_rating type="oars-1.1"/>
+ <releases><release version="1.0" date="2026-12-27"/></releases>
+</component>

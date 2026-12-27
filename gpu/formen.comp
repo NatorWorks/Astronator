@@ -1,0 +1,21 @@
+#version 450
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Sascha Pape
+
+// art 0: halbe Groesse, vierfache Kanalzahl; art 4: zurueck und zur Querverbindung addieren
+layout(local_size_x = 8, local_size_y = 8) in;
+layout(std430, binding = 0) buffer Dat { vec4 D[]; };
+layout(push_constant) uniform P { int W, H, ci, co, gew, bia, ein, aus, art; }; // W, H: Zielgroesse
+void main() {
+  ivec3 p = ivec3(gl_GlobalInvocationID);
+  if (p.x >= W || p.y >= H) return;
+  int a = aus + (p.y * W + p.x) * co + p.z;
+  if (art == 0) {
+    vec4 s;
+    for (int q = 0; q < 4; q++) s[q] = D[ein + ((2 * p.y + q / 2) * 2 * W + 2 * p.x + q % 2) * ci + p.z / 4][p.z % 4];
+    D[a] = s;
+  } else {
+    int q = (p.y % 2) * 2 + p.x % 2, e = ein + (p.y / 2 * (W / 2) + p.x / 2) * ci + 4 * p.z;
+    D[a] += vec4(D[e][q], D[e + 1][q], D[e + 2][q], D[e + 3][q]);
+  }
+}

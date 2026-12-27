@@ -1,0 +1,12 @@
+[Desktop Entry]
+Type=Application
+Name=Astronator
+GenericName=Astrofotografie
+Comment=Astroaufnahmen stapeln und bearbeiten
+Exec=astronator %f
+Icon=astronator
+Terminal=false
+StartupWMClass=astronator
+Categories=Graphics;Photography;Science;Astronomy;
+MimeType=application/x-astronator-projekt;
+Keywords=Astro;Stacking;FITS;RAW;Deep Sky;Komet;

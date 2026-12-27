@@ -1,0 +1,56 @@
+Astronator 1.0
+================
+Ein Projekt von Sascha Pape, © 2026.
+Freies Programm zum Kalibrieren, Registrieren, Stapeln und Bearbeiten von Astroaufnahmen.
+Kein Lizenzschlüssel, keine Anmeldung, keine Internetverbindung nötig.
+Unter Windows und Linux ist der Funktionsumfang gleich (64 Bit, Intel oder AMD).
+
+INSTALLIEREN
+  Windows 10/11:        "Astronator-Setup.exe" doppelklicken.
+                        Administratorrechte sind nicht nötig. Die Datei ist nicht signiert. Zeigt
+                        SmartScreen eine Warnung, geht es über "Weitere Informationen" und
+                        "Trotzdem ausführen" weiter. Entfernen: Einstellungen, Apps.
+  Debian, Ubuntu, Mint: sudo apt install ./astronator_1.0-1_amd64.deb
+                        Entfernen: sudo apt remove astronator
+  Fedora:               sudo dnf install ./astronator-1.0-1.x86_64.rpm
+                        Entfernen: sudo dnf remove astronator
+  Danach steht das Programm im Startmenü und läuft in seinem eigenen Fenster, ohne Browser.
+  Unter Linux braucht das Fenster WebKitGTK; das wird bei der Installation automatisch mitgeholt.
+  Unter Windows braucht es "WebView2" von Microsoft; das ist bei Windows 11 dabei und bei
+  Windows 10 meistens auch. Fehlt es, sagt das Programm Bescheid und öffnet auf Wunsch die Downloadseite.
+
+IN DREI SCHRITTEN
+  1. "Lights" laden; wenn vorhanden auch Darks, Flats, Bias.
+     Oder "Ordner erkennen", wenn die Unterordner lights, darks, flats, bias heißen.
+  2. "Alles stapeln" klicken.
+  3. Unter "Bearbeiten" von oben nach unten arbeiten, dann "Speichern".
+  Der fertige Stapel liegt zusätzlich als FITS (32 Bit) im Ausgabeordner.
+
+ASTRO-KI
+  Unter "Bearbeiten" ganz oben. Die KI rechnet nur auf deinem Computer und braucht kein Internet.
+  Automatisch entwickeln: untersucht das Bild und macht alles von Hintergrund bis Strecken selbst.
+  Entrauschen, Schärfen, Sterne trennen: einzeln einsetzbar, am besten in dieser Reihenfolge.
+  Mit "Rückgängig" kommst du immer zum vorherigen Bild zurück.
+  Die Netze wurden mit simulierten Himmelsaufnahmen und echtem Kamerarauschen (Seestar S50) trainiert. Sehr große, aufgeblähte Sterne
+  (über etwa 10 Pixel) erkennt die KI schlechter; verkleinere das Bild dann vorher.
+
+TIPPS
+  Wolken:      Trübe Bilder lässt Astronator selbst aus. Welche, steht in der Tabelle und im Protokoll.
+  Diagramm:    Neben "Tabelle". Zeigt Schärfe, Sternzahl, Himmel usw. je Light; schlechte per Grenze abwählen.
+  Blinken:     Zeigt die Lights nacheinander, nach dem Registrieren deckungsgleich.
+  Vorher:      Gedrückt halten, um das Bild vor dem letzten Schritt zu sehen.
+  Komet:       Einmal nach dem Kometen und einmal nach Sternen stapeln. Aus dem Sternstapel mit
+               der KI unter "Sterne trennen", Art "Nur Sterne behalten", die Sterne ziehen und speichern.
+               Dann den Kometenstapel öffnen und die Sterne mit "Bild einrechnen" dazunehmen.
+  Darks:       "Darks automatisch anpassen" hilft bei anderer Temperatur oder Belichtung (Bias nötig).
+  Master:      Die gespeicherten Master-Bilder lassen sich statt der Einzelbilder wieder laden.
+
+PLATZ UND SPEICHER
+  Zwischendateien liegen im Cache-Ordner des Benutzers und werden beim Beenden gelöscht.
+  Rechne bei 24 Megapixeln mit etwa 50 MB je Light, während des Stapelns zusätzlich 150 MB je Light.
+  Anderer Ort: Umgebungsvariable ASTRONATOR_TMP auf einen Ordner setzen.
+
+LIZENZ
+  GNU General Public License 3 (Datei LICENSE). Du darfst Astronator nutzen, ändern und weitergeben.
+  Wer eine geänderte Fassung weitergibt, muss deren Quellcode ebenfalls unter der GPL 3 offenlegen.
+  Fremde Bestandteile wie LibRaw (LGPL 2.1) stehen mit ihren Lizenzen in LIZENZEN.txt.

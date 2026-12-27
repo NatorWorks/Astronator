@@ -1,0 +1,27 @@
+#version 450
+// SPDX-License-Identifier: GPL-3.0-only
+// Copyright (C) 2026 Sascha Pape
+
+// Faltung 1x1 oder 3x3; Kanaele liegen in Vierergruppen
+layout(local_size_x = 8, local_size_y = 8) in;
+layout(constant_id = 0) const int K = 3;
+layout(std430, binding = 0) buffer Dat { vec4 D[]; };
+layout(std430, binding = 1) readonly buffer Gew { mat4 G[]; };
+layout(std430, binding = 2) readonly buffer Bia { vec4 B[]; };
+layout(push_constant) uniform P { int W, H, ci, co, gew, bia, ein, aus, art; };
+void main() {
+  ivec3 p = ivec3(gl_GlobalInvocationID);
+  if (p.x >= W || p.y >= H) return;
+  vec4 s = B[bia + p.z];
+  int g = gew + p.z * K * K * ci;
+  for (int j = 0; j < K; j++)
+    for (int i = 0; i < K; i++) {
+      int x = p.x + i - K / 2, y = p.y + j - K / 2;
+      if (x < 0 || y < 0 || x >= W || y >= H) continue;
+      int e = ein + (y * W + x) * ci, w = g + (j * K + i) * ci;
+      for (int c = 0; c < ci; c++) s += G[w + c] * D[e + c];
+    }
+  if ((art & 1) != 0) s = max(s, vec4(0));
+  int a = aus + (p.y * W + p.x) * co + p.z;
+  D[a] = (art & 2) != 0 ? D[a] + s : s;
+}
